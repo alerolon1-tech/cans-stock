@@ -22,6 +22,17 @@ jobs:
       - name: Íconos de la app
         run: npx capacitor-assets generate --android --assetPath resources --iconBackgroundColor '#1f3b2d' --splashBackgroundColor '#1f3b2d' --splashBackgroundColorDark '#1f3b2d'
       - run: npx cap sync android
+      - name: Llave de firma fija (para poder instalar encima de versiones anteriores)
+        env:
+          LLAVE: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$LLAVE" ]; then
+            mkdir -p ~/.android
+            echo "$LLAVE" | base64 -d > ~/.android/debug.keystore
+            echo "Llave fija cargada"
+          else
+            echo "::warning::Falta el secreto ANDROID_KEYSTORE_B64: esta versión se firma con una llave nueva"
+          fi
       - name: Compilar
         working-directory: android
         run: ./gradlew assembleDebug
