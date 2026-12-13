@@ -1,0 +1,7 @@
+{
+  "appId": "ar.com.cans.stock",
+  "appName": "CANS Stock",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#1f3b2d" }
+}

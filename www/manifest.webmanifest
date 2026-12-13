@@ -1,0 +1,17 @@
+{
+  "name": "CANS · Stock e insumos",
+  "short_name": "CANS Stock",
+  "description": "Control de stock de viandas e insumos de CANS Cocina Animal",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1f3b2d",
+  "theme_color": "#1f3b2d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
