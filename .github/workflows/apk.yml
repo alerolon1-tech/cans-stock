@@ -20,7 +20,7 @@ jobs:
       - run: npm install
       - run: npx cap add android
       - name: Íconos de la app
-        run: npx capacitor-assets generate --android --assetPath resources
+        run: npx capacitor-assets generate --android --assetPath resources --iconBackgroundColor '#1f3b2d' --splashBackgroundColor '#1f3b2d' --splashBackgroundColorDark '#1f3b2d'
       - run: npx cap sync android
       - name: Compilar
         working-directory: android
